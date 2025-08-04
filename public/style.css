@@ -1,0 +1,105 @@
+/* Reset and core styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #212121;
+  line-height: 1.6;
+}
+.app-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.header-icon {
+  width: 32px;
+  height: 32px;
+  fill: #1e88e5;
+}
+h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+/* Video Section */
+.camera-view {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+video {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+.camera-controls {
+  margin-top: 10px;
+}
+button {
+  background-color: #1e88e5;
+  border: none;
+  color: white;
+  padding: 0.6rem 0.8rem;
+  margin: 0 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #1565c0;
+}
+button .icon {
+  width: 20px;
+  height: 20px;
+  fill: white;
+}
+.capture-icon {
+  width: 28px;
+  height: 28px;
+}
+
+/* Gallery Section */
+.gallery-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+.gallery-icon {
+  width: 24px;
+  height: 24px;
+  fill: #1e88e5;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1rem;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  object-fit: cover;
+  aspect-ratio: 1;
+  transition: transform 0.2s;
+}
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
